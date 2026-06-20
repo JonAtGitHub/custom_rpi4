@@ -27,7 +27,7 @@ CONFIG_ARCH_BCM2835=y
 # CONFIG_CAVIUM_ERRATUM_23154 is not set
 # CONFIG_CAVIUM_ERRATUM_27456 is not set
 CONFIG_NR_CPUS=4
-CONFIG_CMDLINE="console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/mmcblk0p2 rootfstype=f2fs rootwait"
+CONFIG_CMDLINE="console=ttyAMA0,115200 kgdboc=ttyAMA0,115200 root=/dev/sda2 rootfstype=f2fs rootwait"
 # CONFIG_EFI is not set
 # CONFIG_SUSPEND is not set
 CONFIG_PM=y
