@@ -1,3 +1,17 @@
+This is a custom Nerves for the Raspberry Pi 4 Model B (based on v2.0.4):
+
+* Boot and run from /dev/sda* USB drive rather than /dev/mmcblk0* SD card.
+* Initial burn to USB and subsequent OTA updates tested.
+* Persistent application data in /data tested.
+
+Motivation
+
+I have an RPi4 that seems to destroy SD cards when removed from the slot.
+That RPi4 is also in a case with no external access to the card. A USB drive
+better supports my workflow.
+
+Orginal README content follows...
+
 # Raspberry Pi 4 Model B (64-bit)
 
 [![Hex version](https://img.shields.io/hexpm/v/nerves_system_rpi4.svg "Hex version")](https://hex.pm/packages/nerves_system_rpi4)
